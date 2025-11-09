@@ -1,0 +1,50 @@
+.student-page {
+  padding: 40px;
+  background-color: #f9f9f9;
+}
+
+.student-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.student-toolbar {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.student-toolbar input,
+.student-toolbar select {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 200px;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.student-card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.student-card h4 {
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #007bff;
+}
+
+.student-card p {
+  font-size: 14px;
+  color: #555;
+}

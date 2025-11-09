@@ -1,0 +1,54 @@
+.grades-toolbar {
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.grades-toolbar select {
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.grades-section {
+  margin-top: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.grades-section h3 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: #333;
+}
+
+.grades-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.grades-table th,
+.grades-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.grades-table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+.grades-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.first-rank {
+  background-color: #d4edda; /* highlight for rank 1 */
+  font-weight: bold;
+  color: #155724;
+}

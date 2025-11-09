@@ -1,0 +1,44 @@
+.timetable-wrapper {
+  padding: 32px;
+  background-color: #f9fafb;
+}
+
+.timetable-wrapper h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #2c3e50;
+}
+
+.timetable-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.timetable-table th,
+.timetable-table td {
+  padding: 14px 12px;
+  text-align: center;
+  border-bottom: 1px solid #ecf0f1;
+  font-size: 14px;
+  color: #34495e;
+}
+
+.timetable-table th {
+  background-color: #ecf0f1;
+  font-weight: 600;
+}
+
+.timetable-table tr:hover td {
+  background-color: #f0f4f8;
+}
+
+.timetable-table td:first-child,
+.timetable-table th:first-child {
+  font-weight: bold;
+  color: #2c3e50;
+}
